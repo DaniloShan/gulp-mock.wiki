@@ -11,7 +11,9 @@ npm install --save-dev gulp-mock
 ## 用法
 
 > 所有 mock 模版 **必须** 放在 source 路径中.
+
 > 所有生成的数据会被放入 api 路径中.
+
 > 必须指定 apiPath, sourcePath, dirName 这三个变量.
 
 ```js
